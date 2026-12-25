@@ -1,0 +1,29 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " B ",
+        "NSN",
+        "OMO"
+    ],
+    "key": {
+        "B": {
+            "item": "minecraft:blaze_rod"
+        },
+        "N": {
+            "item": "minecraft:nether_star"
+        },
+        "S": {
+            "item": "minecraft:netherite_sword"
+        },
+        "O": {
+            "item": "minecraft:obsidian"
+        },
+        "M": {
+            "item": "minecraft:magma_cream"
+        }
+    },
+    "result": {
+        "item": "phoenixsword:phoenix_sword",
+        "count": 1
+    }
+}

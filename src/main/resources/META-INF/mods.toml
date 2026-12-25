@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="phoenixsword"
+version="1.0.0"
+displayName="Phoenix Sword"
+description='''Adds the legendary Phoenix Sword: obsidian-forged blade with molten edges, 12 damage, 2500 durability, fire immunity, and 4 fiery abilities with independent cooldowns.'''
+
+[[dependencies.phoenixsword]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.phoenixsword]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
